@@ -1,7 +1,9 @@
 // server.js
 
 const express = require('express');
-const cors = require('cors'); // CORS middleware import karein
+const cors = require('cors');
+app.use(cors());
+// const cors = require('cors'); // CORS middleware import karein
 
 const app = express();
 // Environment variable (Render ka port) ya 3000 ka upyog karein
